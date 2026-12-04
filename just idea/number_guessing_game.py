@@ -21,8 +21,8 @@ if level == "easy" :
             print(f" correct ! , you won in {c} attempts")
             win = True
             break
-if win == False:
-    print("you lose , your attempts is  10")
+    if win == False:
+        print("you lose , your attempts is  10")
 
 if level == "medium" :
     guess_computer = random.randint(1 , 100)
@@ -37,8 +37,8 @@ if level == "medium" :
             print(f" correct ! , you won in {c} attempts")
             win = True
             break
-if win == False :
-    print("you lose , your attempts is  10")
+    if win == False :
+        print("you lose , your attempts is  10")
 
 
 if level == "hard" :
@@ -54,7 +54,7 @@ if level == "hard" :
             print(f" correct ! , you won in {c} attempts")
             win = True
             break
-if win == False :
-    print("you lose , your attempts is  10")
+    if win == False :
+        print("you lose , your attempts is  10")
 
 
